@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fan Hu | Academic Homepage</title>
+
+<meta name="description"
+content="Academic homepage of Fan Hu. Research interests include Spiking Neural Networks, Large Language Models, and Efficient AI.">
+
+<meta name="author" content="Fan Hu">
+
+<style>
+
+/* =====================================
+   1. GLOBAL SETTINGS
+===================================== */
+
+:root {
+    --text: #222222;
+    --secondary: #666666;
+    --muted: #929292;
+    --accent: #315f91;
+    --border: #eaeaea;
+    --background: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+
+    font-family:
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    font-size: 15px;
+    line-height: 1.75;
+
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================================
+   2. PAGE CONTAINER
+===================================== */
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 34px;
+}
+
+
+/* =====================================
+   3. NAVIGATION
+===================================== */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 22px 0;
+    border-bottom: 1px solid var(--border);
+
+    position: sticky;
+    top: 0;
+
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: blur(10px);
+
+    z-index: 100;
+}
+
+.nav-logo {
+    font-size: 16px;
+    font-weight: 750;
+    color: var(--text);
+    letter-spacing: 0.5px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 23px;
+    align-items: center;
+}
+
+.nav-links a {
+    font-size: 13px;
+    color: var(--secondary);
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: var(--accent);
+}
+
+
+/* =====================================
+   4. HERO
+===================================== */
+
+.hero {
+    padding: 92px 0 62px;
+}
+
+.hero h1 {
+    font-size: 51px;
+    font-weight: 750;
+    line-height: 1.2;
+    letter-spacing: -2px;
+    margin-bottom: 12px;
+}
+
+.hero-role {
+    font-size: 17px;
+    color: #555555;
+}
+
+.hero-school {
+    font-size: 14px;
+    color: var(--muted);
+    margin-top: 2px;
+}
+
+.hero-description {
+    max-width: 720px;
+    margin-top: 24px;
+    color: #555555;
+    line-height: 1.85;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 25px;
+}
+
+.social-links a {
+    font-size: 14px;
+    font-weight: 550;
+}
+
+
+/* =====================================
+   5. SECTION
+===================================== */
+
+section {
+    padding: 38px 0;
+    border-top: 1px solid var(--border);
+    scroll-margin-top: 85px;
+}
+
+.section-title {
+    font-size: 21px;
+    font-weight: 700;
+    margin-bottom: 21px;
+    letter-spacing: -0.3px;
+}
+
+.section-description {
+    color: var(--secondary);
+    line-height: 1.85;
+}
+
+
+/* =====================================
+   6. ABOUT
+===================================== */
+
+.about p {
+    margin-bottom: 13px;
+    color: #555555;
+}
+
+
+/* =====================================
+   7. RESEARCH INTERESTS
+===================================== */
+
+.interest-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.interest {
+    border: 1px solid #e5e5e5;
+    border-radius: 4px;
+    padding: 6px 13px;
+    color: #555555;
+    font-size: 13px;
+}
+
+
+/* =====================================
+   8. NEWS
+===================================== */
+
+.news-item {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.news-date {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.news-content {
+    color: #444444;
+}
+
+
+/* =====================================
+   9. RESEARCH PROJECTS
+===================================== */
+
+.project {
+    margin-bottom: 29px;
+}
+
+.project:last-child {
+    margin-bottom: 0;
+}
+
+.project-title {
+    font-size: 16px;
+    font-weight: 650;
+    color: #292929;
+}
+
+.project-subtitle {
+    font-size: 13px;
+    color: var(--muted);
+    margin: 3px 0 9px;
+}
+
+.project-description {
+    color: #555555;
+    line-height: 1.85;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+}
+
+.project-tags span {
+    color: #777777;
+    background: #f6f6f6;
+    padding: 2px 9px;
+    border-radius: 3px;
+    font-size: 11px;
+}
+
+
+/* =====================================
+   10. EDUCATION
+===================================== */
+
+.education-item {
+    margin-bottom: 20px;
+}
+
+.education-name {
+    font-size: 16px;
+    font-weight: 650;
+}
+
+.education-detail {
+    color: #777777;
+    font-size: 14px;
+}
+
+
+/* =====================================
+   11. HONORS
+===================================== */
+
+.award-item {
+    display: flex;
+    gap: 14px;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.award-year {
+    width: 58px;
+    flex-shrink: 0;
+    color: #888888;
+    font-size: 13px;
+}
+
+.award-name {
+    color: #444444;
+}
+
+
+/* =====================================
+   12. CONTACT
+===================================== */
+
+.contact-text {
+    color: #555555;
+    margin-bottom: 10px;
+}
+
+
+/* =====================================
+   13. FOOTER
+===================================== */
+
+footer {
+    text-align: center;
+    padding: 35px 0 40px;
+    font-size: 12px;
+    color: #999999;
+}
+
+
+/* =====================================
+   14. RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 650px) {
+
+    .container {
+        padding: 0 21px;
+    }
+
+    nav {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .nav-links {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 65px 0 43px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .news-item {
+        grid-template-columns: 75px 1fr;
+        gap: 8px;
+    }
+
+    section {
+        padding: 30px 0;
+    }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<div class="container">
+
+
+<!-- NAVIGATION -->
+
+<nav>
+
+    <a class="nav-logo" href="#home">
+        FAN HU
+    </a>
+
+    <div class="nav-links">
+
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#education">Education</a>
+        <a href="#honors">Honors</a>
+        <a href="#contact">Contact</a>
+
+    </div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<header class="hero" id="home">
+
+    <h1>Fan Hu</h1>
+
+    <div class="hero-role">
+        Undergraduate Student
+    </div>
+
+    <div class="hero-school">
+        Northeastern University
+    </div>
+
+    <p class="hero-description">
+
+        I am an undergraduate student at Northeastern University,
+        interested in efficient artificial intelligence,
+        spiking neural networks, and large language models.
+
+        My research interests focus on bridging neural
+        computation, model efficiency, and practical AI inference.
+
+    </p>
+
+    <div class="social-links">
+
+        <a href="https://github.com/sailindependent6-afk"
+           target="_blank"
+           rel="noopener noreferrer">
+            GitHub ↗
+        </a>
+
+        <a href="mailto:sailindependent6@gmail.com">
+            Email ↗
+        </a>
+
+        <a href="https://openreview.net/"
+           target="_blank"
+           rel="noopener noreferrer">
+            OpenReview ↗
+        </a>
+
+    </div>
+
+</header>
+
+
+<!-- ABOUT ME -->
+
+<section id="about">
+
+    <h2 class="section-title">
+        About Me
+    </h2>
+
+    <div class="about">
+
+        <p>
+
+            I am an undergraduate student at Northeastern University
+            with a strong interest in artificial intelligence
+            and computer science.
+
+        </p>
+
+        <p>
+
+            My current research focuses on Spiking Neural Networks
+            (SNNs) for Large Language Models (LLMs), particularly
+            the challenges of inference efficiency, model accuracy.
+
+        </p>
+
+        <p>
+
+            I am interested in exploring efficient neural
+            architectures, model compression, quantization,
+            and hardware-aware inference optimization.
+
+        </p>
+
+        <p>
+
+            Beyond research, I actively participate in academic
+            competitions, scientific innovation projects,
+            and student activities.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- RESEARCH INTERESTS -->
+
+<section id="research">
+
+    <h2 class="section-title">
+        Research Interests
+    </h2>
+
+    <p class="section-description">
+
+        My research interests lie at the intersection of
+        neural computation, large-scale models, and efficient AI.
+
+    </p>
+
+    <div class="interest-grid">
+
+        <span class="interest">
+            Large Language Models
+        </span>
+
+        <span class="interest">
+            Spiking Neural Networks
+        </span>
+
+        <span class="interest">
+            Model Compression
+        </span>
+
+        <span class="interest">
+            Neural Network Quantization
+        </span>
+
+        <span class="interest">
+            Efficient Inference
+        </span>
+
+        <span class="interest">
+            Hardware-aware Optimization
+        </span>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+    <h2 class="section-title">
+        Education
+    </h2>
+
+    <div class="education-item">
+
+        <div class="education-name">
+
+            Northeastern University
+
+        </div>
+
+        <div class="education-detail">
+
+            Undergraduate Student
+
+        </div>
+
+        <div class="education-detail">
+
+            Research Interests: Artificial Intelligence,
+            Neural Networks, and Efficient Computing.
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- HONORS & AWARDS -->
+
+<section id="honors">
+
+    <h2 class="section-title">
+        Honors & Awards
+    </h2>
+
+    <div class="award-item">
+
+        <div class="award-year">
+            2026
+        </div>
+
+        <div class="award-name">
+
+            National Scholarship
+
+            <br>
+
+            <span class="section-description">
+                2025–2026 Academic Year
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <div class="award-item">
+
+        <div class="award-year">
+            2026
+        </div>
+
+        <div class="award-name">
+
+            First Prize
+
+            <br>
+
+            <span class="section-description">
+                RoboCup National Competition
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <h2 class="section-title">
+        Contact
+    </h2>
+
+    <p class="contact-text">
+
+        I welcome academic discussions,
+        research collaborations, and opportunities
+        related to efficient artificial intelligence.
+
+    </p>
+
+    <p class="contact-text">
+
+        Email:
+
+        <a href="mailto:sailindependent6@gmail.com">
+            sailindependent6@gmail.com
+        </a>
+
+    </p>
+
+    <p class="contact-text">
+
+        GitHub:
+
+        <a href="https://github.com/sailindependent6-afk"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            sailindependent6-afk
+
+        </a>
+
+    </p>
+
+    <p class="contact-text">
+
+        Academic Profile:
+
+        <a href="https://openreview.net/"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            OpenReview
+
+        </a>
+
+    </p>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    © 2026 Fan Hu. All rights reserved.
+
+    <br>
+
+    Built with HTML & CSS.
+
+</footer>
+
+
+</div>
+
+</body>
+</html>
